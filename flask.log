@@ -1,0 +1,40 @@
+/home/jules/.pyenv/versions/3.12.12/lib/python3.12/site-packages/telegram/utils/request.py:49: UserWarning: python-telegram-bot is using upstream urllib3. This is allowed but not supported by python-telegram-bot maintainers.
+  warnings.warn(
+ * Serving Flask app 'app' (lazy loading)
+ * Environment: production
+   WARNING: This is a development server. Do not use it in a production deployment.
+   Use a production WSGI server instead.
+ * Debug mode: on
+ * Running on http://127.0.0.1:5001/ (Press CTRL+C to quit)
+ * Restarting with stat
+/home/jules/.pyenv/versions/3.12.12/lib/python3.12/site-packages/telegram/utils/request.py:49: UserWarning: python-telegram-bot is using upstream urllib3. This is allowed but not supported by python-telegram-bot maintainers.
+  warnings.warn(
+ * Debugger is active!
+ * Debugger PIN: 969-355-207
+127.0.0.1 - - [12/Dec/2025 13:28:53] "POST /upload HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2025 13:29:01] "GET /list HTTP/1.1" 200 -
+127.0.0.1 - - [12/Dec/2025 13:29:10] "GET /download/test_api_upload_2.txt HTTP/1.1" 200 -
+ * Detected change in '/app/test_app.py', reloading
+ * Restarting with stat
+/home/jules/.pyenv/versions/3.12.12/lib/python3.12/site-packages/telegram/utils/request.py:49: UserWarning: python-telegram-bot is using upstream urllib3. This is allowed but not supported by python-telegram-bot maintainers.
+  warnings.warn(
+ * Debugger is active!
+ * Debugger PIN: 969-355-207
+ * Detected change in '/app/telegram_bot.py', reloading
+ * Restarting with stat
+/home/jules/.pyenv/versions/3.12.12/lib/python3.12/site-packages/telegram/utils/request.py:49: UserWarning: python-telegram-bot is using upstream urllib3. This is allowed but not supported by python-telegram-bot maintainers.
+  warnings.warn(
+ * Debugger is active!
+ * Debugger PIN: 969-355-207
+ * Detected change in '/app/config.py', reloading
+ * Restarting with stat
+/home/jules/.pyenv/versions/3.12.12/lib/python3.12/site-packages/telegram/utils/request.py:49: UserWarning: python-telegram-bot is using upstream urllib3. This is allowed but not supported by python-telegram-bot maintainers.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/app/app.py", line 3, in <module>
+    from telegram_bot import TelegramBot
+  File "/app/telegram_bot.py", line 2, in <module>
+    from config import TG_KEY, TG_CHAT_ID
+  File "/app/config.py", line 2, in <module>
+    from dotenv import load_dotenv
+ModuleNotFoundError: No module named 'dotenv'

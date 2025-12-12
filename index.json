@@ -1,0 +1,20 @@
+{
+    "test_api_upload.txt": [
+        {
+            "hash": "3d49cb05d08c797aab254c3b44f82b18b440b72bbf83cc071a1c1573ec5c6caf",
+            "message_id": 6429
+        }
+    ],
+    "test_api_upload_2.txt": [
+        {
+            "hash": "9f9bbcdf627d8f766de9e783c0b71fa2c092a5c9bca0fdf993a5b2d394e5d16c",
+            "message_id": 6430
+        }
+    ],
+    "test_api_file.txt": [
+        {
+            "hash": "b8bc7cb2aaa1eba32114602dd5aff23e6e20135b7c9e1bce06e7201624c7018f",
+            "message_id": 12345
+        }
+    ]
+}
